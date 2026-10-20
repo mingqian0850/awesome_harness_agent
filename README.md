@@ -1,5 +1,7 @@
 # Awesome Harness Agent
 
+[数据与工业操作学习补充 · 中文](basics/robot-execution-traces.zh-CN.md) · [English](basics/robot-execution-traces.en.md)
+
 精选 **Agent Harness（智能体脚手架）** 生态的 arXiv 论文、开源框架、协议标准与学习资源。
 
 > **Harness** 指模型之外的"脚手架"：agent 循环、工具调用、上下文管理、沙箱与安全、
