@@ -1,5 +1,7 @@
 # Awesome Harness Agent
 
+[主题最新进展 · 2026-10-21 · 中文](basics/topic-progress-2026-10-21.zh-CN.md) · [English](basics/topic-progress-2026-10-21.en.md)
+
 [数据与工业操作学习补充 · 中文](basics/robot-execution-traces.zh-CN.md) · [English](basics/robot-execution-traces.en.md)
 
 精选 **Agent Harness（智能体脚手架）** 生态的 arXiv 论文、开源框架、协议标准与学习资源。
@@ -54,7 +56,7 @@
 
 | 项目 | 说明 | ⭐ |
 |------|------|---|
-| [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) | DeepSeek 官方插件式 agent harness，基于 Cordis；MIT，开发者预览阶段，接口可能不兼容更新（2026-10-08 核验） | — |
+| [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) | DeepSeek 官方插件式 agent harness，基于 Cordis；MIT；最新核查发布为 dsh-v0.2.1-rc.2，仍是候选版本，实验性接口需按版本验证（2026-10-21 核验） | — |
 | [Deep Agents](https://github.com/langchain-ai/deepagents) | 基于 LangGraph 的 agent harness：隔离上下文的子 agent、文件系统、上下文压缩、持久记忆与人工介入 | 30.0k |
 | [MetaGPT](https://github.com/FoundationAgents/MetaGPT) | 多 agent 软件公司范式（角色分工流水线） | 71k |
 | [AutoGen](https://github.com/microsoft/autogen) | 微软多 agent 对话/协作框架 | 61k |

@@ -1,0 +1,45 @@
+{
+  "reviewed_at": "2026-10-21",
+  "topic": "Agent harness updates and available implementations",
+  "source_urls": [
+    "https://arxiv.org/abs/2610.14224",
+    "https://arxiv.org/abs/2610.18813",
+    "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.1-rc.1",
+    "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.1-rc.2",
+    "https://github.com/google-research/harness2/tree/1cfe254e8d25b15f37048c3730134686abe60335",
+    "https://github.com/zgcagi/Harness-RSI"
+  ],
+  "validation_scope": "Primary-source inspection and document checks; no upstream execution.",
+  "preserved": "Historical review dates, automated feeds and repository visibility.",
+  "paper_records": [
+    {
+      "id": "http://arxiv.org/abs/2610.18813v1",
+      "title": "Self-Evolving Agent Harness",
+      "published": "2026-10-13T17:48:49Z",
+      "updated": "2026-10-13T17:48:49Z"
+    },
+    {
+      "id": "http://arxiv.org/abs/2610.14224v1",
+      "title": "Harness^2: Recursive Agent Harnessing for an Open World",
+      "published": "2026-10-09T18:34:25Z",
+      "updated": "2026-10-09T18:34:25Z"
+    }
+  ],
+  "release_records": [
+    {
+      "tag": "dsh-v0.2.1-rc.2",
+      "date": "2026-10-17T08:16:33Z",
+      "prerelease": true,
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.1-rc.2"
+    },
+    {
+      "tag": "dsh-v0.2.1-rc.1",
+      "date": "2026-10-17T05:22:10Z",
+      "prerelease": true,
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.1-rc.1"
+    }
+  ],
+  "code_revisions": {
+    "google-research/harness2": "1cfe254e8d25b15f37048c3730134686abe60335"
+  }
+}
